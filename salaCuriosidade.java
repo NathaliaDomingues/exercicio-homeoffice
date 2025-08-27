@@ -1,10 +1,9 @@
 public class salaCuriosidade extends Sala {
     public salaCuriosidade() {
-        super("Sala das Curiosidades", "Saiba mais sobre o Java", 2025);
+        super("Sala das Curiosidades", "Saiba mais sobre o Java.", 2025);
     }
 
-    public void exibirInfo() {
-
+    public void exibirInfo(){
         System.out.println("--CURIOSIDADES--");
         System.out.println("- 'Java' vem do café, por causa da popularidade do café entre os desenvolvedores na ilha de java, na indonésia.");
         System.out.println("- A linguagem Java não foi criada para a internet, mas sim com o objetivo de desenvolver software para dispositivos embarcados, como televisores interativos e controles remotos inteligentes.");

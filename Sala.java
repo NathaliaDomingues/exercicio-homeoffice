@@ -1,37 +1,36 @@
-public abstract class Sala {
+public abstract class Sala{
     private static String nome;
     private static String descricao;
     private static int anoCriacao;
 
     public Sala(String nome, String descricao, int anoCriacao){
-        Sala.nome = nome;
-        Sala.descricao = descricao;
-        Sala.anoCriacao = anoCriacao;
+        this.nome = nome;
+        this.descricao = descricao;
+        this.anoCriacao = anoCriacao;
     }
 
-
     public void setNome(String nome) {
-        Sala.nome = nome;
+        this.nome = nome;
     }
     public static String getNome() {
         return nome;
     }
 
-
     public void setDescricao(String descricao) {
-        Sala.descricao = descricao;
+        this.descricao = descricao;
     }
 
     public static String getDescricao() {
         return descricao;
     }
 
-
     public void setAnoCriacao(int anoCriacao) {
-        Sala.anoCriacao = anoCriacao;
+        this.anoCriacao = anoCriacao;
     }
 
     public static int getAnoCriacao() {
         return anoCriacao;
     }
+
+    public abstract void exibirInfo();
 }

@@ -28,24 +28,21 @@ public class Main {
         Visitante visitante = new Visitante(nome, idade);
         System.out.println("Olá " + visitante.nome);
         System.out.println("Digite a sala de sua escolha:");
-        String escolha = scanner.next();
+        int escolha = scanner.nextInt();
 
         //imprimir
         switch (escolha){
-            case "1":
+            case 1:
                 visitante.explorarSala(sala1);
-                sala1.exibirInfo();
                 break;
-            case "2":
+            case 2:
                 visitante.explorarSala(sala2);
-                sala2.exibirInfo();
                 break;
-            case "3":
+            case 3:
                 visitante.explorarSala(sala3);
-                sala3.exibirInfo();
                 break;
             default:
                 System.out.println("Sala Inválida");
-            }
         }
     }
+}
